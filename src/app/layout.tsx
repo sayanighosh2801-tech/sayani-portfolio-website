@@ -21,7 +21,7 @@ const switzer = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://adm04.github.io"),
+  metadataBase: new URL("https://sayanighosh2801-tech.github.io"),
   referrer: "strict-origin-when-cross-origin",
   title: "Sayani Ghosh — Graphic & Visual Designer, Kolkata",
   description:

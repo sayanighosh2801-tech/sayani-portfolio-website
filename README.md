@@ -2,7 +2,7 @@
 
 Portfolio website of **Sayani Ghosh**, a graphic and visual designer based in Kolkata. It shows ten projects (108 pieces): e-commerce listings, social campaigns, logos and brand identities, print, one app UI and personal illustration.
 
-**Live site:** https://adm04.github.io/sayani-portfolio-website/
+**Live site:** https://sayanighosh2801-tech.github.io/sayani-portfolio-website/
 
 ## Pages
 
