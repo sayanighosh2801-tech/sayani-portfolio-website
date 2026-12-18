@@ -1,27 +1,22 @@
 {
-  "name": "ai-website-clone-template",
-  "version": "0.6.2",
+  "name": "sayani-portfolio-website",
+  "version": "1.0.0",
   "private": true,
-  "description": "Clone any website into a clean, modern Next.js codebase using AI coding agents",
-  "author": "JCodesMore",
-  "license": "MIT",
+  "description": "Portfolio website of Sayani Ghosh, graphic and visual designer, Kolkata",
+  "author": "Sayani Ghosh",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template.git"
+    "url": "https://github.com/sayanighosh2801-tech/sayani-portfolio-website.git"
   },
-  "homepage": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "homepage": "https://sayani-portfolio-website.vercel.app/",
   "bugs": {
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template/issues"
+    "url": "https://github.com/sayanighosh2801-tech/sayani-portfolio-website/issues"
   },
   "keywords": [
-    "claude-code",
-    "website-clone",
-    "reverse-engineering",
-    "nextjs",
-    "ai",
-    "template",
-    "tailwindcss",
-    "shadcn-ui"
+    "portfolio",
+    "graphic-design",
+    "nextjs"
   ],
   "engines": {
     "node": ">=24"

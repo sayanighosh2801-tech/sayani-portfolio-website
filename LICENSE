@@ -1,6 +1,21 @@
+Copyright (c) 2026 Sayani Ghosh. All rights reserved.
+
+PORTFOLIO CONTENT
+
+All designs, artwork, illustrations, photographs, the CV and other portfolio
+content (including everything under public/sites/sayani/ and the text in
+src/components/sites/sayani/data.ts) are the work of Sayani Ghosh. This
+content is NOT covered by the MIT License below. It may not be copied, reused,
+modified or redistributed without the prior written permission of Sayani Ghosh.
+
+SOURCE CODE
+
+The source code of this website is released under the MIT License:
+
 MIT License
 
-Copyright (c) 2025 JCodesMore
+Copyright (c) 2026 Sayani Ghosh
+Copyright (c) 2025 JCodesMore (original project template)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
